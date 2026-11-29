@@ -2,8 +2,8 @@
 Domain: Education – Devanagari Literacy Content Generation Assistant Conditional GAN
 
 ## Files
-* `Brunda_N_2548306_GenAI_ESE.ipynb` – full notebook (Colab, T4 GPU), runs top to bottom
-* `my_sentences.txt` – own sentences (≥ 50) · `AI_USE.md` · `MODEL_CARD.md` · `REPORT_TEMPLATE.md`
+* `Brunda_N_2548306_GenAI_ESE.ipynb` – notebook (Colab, T4 GPU), 
+* `my_sentences.txt` – own sentences (≥ 50) · `AI_USE.md` · `MODEL_CARD.md` 
 
 ## Run
 1. Open the notebook in Google Colab, set GPU runtime, upload `my_sentences.txt`.
