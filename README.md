@@ -1,4 +1,3 @@
-# Applied GenAI ESE-A 
 Domain: Education – Devanagari Literacy Content Generation Assistant Conditional GAN
 
 ## Files
