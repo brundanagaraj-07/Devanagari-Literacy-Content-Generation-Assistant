@@ -1,5 +1,5 @@
-# Applied GenAI ESE-A – Brunda N (2548306)
-Domain: Education – Devanagari Literacy Content Generation Assistant · Twist 1: Conditional GAN
+# Applied GenAI ESE-A 
+Domain: Education – Devanagari Literacy Content Generation Assistant Conditional GAN
 
 ## Files
 * `Brunda_N_2548306_GenAI_ESE.ipynb` – full notebook (Colab, T4 GPU), runs top to bottom
