@@ -1,7 +1,7 @@
 Domain: Education – Devanagari Literacy Content Generation Assistant Conditional GAN
 
 ## Files
-* `Brunda_N_2548306_GenAI_ESE.ipynb` – notebook (Colab, T4 GPU), 
+* `Brunda_N_2548306_GenAI_ESE.ipynb` – Colab notebook , 
 * `my_sentences.txt` – own sentences (≥ 50) · `AI_USE.md` · `MODEL_CARD.md` 
 
 ## Run
